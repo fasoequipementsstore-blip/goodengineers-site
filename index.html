@@ -126,6 +126,21 @@ nav {
 .tarif-det li { list-style: none; padding-left: 26px; position: relative; }
 .tarif-det li::before { content: ''; position: absolute; left: 0; top: 7px; width: 12px; height: 12px; background: var(--jaune); }
 
+/* PARTENAIRES */
+.etat { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; background: var(--noir); border: 2px solid var(--jaune); border-radius: 6px; padding: 30px 34px; margin-bottom: 22px; }
+.etat-drapeau { width: 84px; height: 56px; display: grid; grid-template-rows: 1fr 1fr; position: relative; border-radius: 3px; overflow: hidden; }
+.etat-drapeau span:first-child { background: #EF2B2D; }
+.etat-drapeau span:last-child { background: #009E49; }
+.etat-drapeau i { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #FCD116; font-style: normal; font-size: 26px; line-height: 1; }
+.etat h3 { font-family: 'Oswald', sans-serif; font-size: 26px; text-transform: uppercase; color: #fff; margin-bottom: 6px; }
+.etat p { color: #BDB8AE; font-size: 15px; line-height: 1.6; }
+.partenaires { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.partenaire { background: var(--acier); border-left: 6px solid var(--jaune); border-radius: 4px; padding: 24px 22px; display: flex; align-items: center; min-height: 96px; }
+.partenaire span { font-family: 'Oswald', sans-serif; font-size: 20px; font-weight: 600; text-transform: uppercase; color: #fff; letter-spacing: .03em; line-height: 1.15; }
+.partenaire.autres span { color: var(--jaune); font-weight: 500; font-size: 17px; }
+@media (max-width: 980px) { .partenaires { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 680px) { .partenaires { grid-template-columns: 1fr; } .etat { grid-template-columns: 1fr; padding: 24px 20px; } }
+
 /* FORMULAIRE */
 .form-zone { background: var(--asphalte); }
 .form-carte { max-width: 820px; margin: 0 auto; background: #fff; border-radius: 6px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
@@ -200,6 +215,7 @@ footer .rccm { font-size: 12px; color: #5F5B53; margin-top: 14px; }
     <a href="#programme">Programme</a>
     <a href="#plateformes">Plateformes</a>
     <a href="#modalites">Modalités</a>
+    <a href="#partenaires">Partenaires</a>
     <a href="#contact">Contact</a>
     <a href="#candidature" class="nav-cta">Postuler</a>
   </div>
@@ -341,6 +357,32 @@ footer .rccm { font-size: 12px; color: #5F5B53; margin-top: 14px; }
         <li>Frais de formation communiqués aux candidats après étude de leur dossier</li>
         <li><a href="#candidature" class="btn btn-jaune" style="margin-top:8px">Déposer ma candidature</a></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PARTENAIRES -->
+<section class="section sombre" id="partenaires">
+  <div class="wrap">
+    <div class="titre">
+      <div class="sur">Partenaires & investisseurs</div>
+      <h2>Ils nous accompagnent</h2>
+      <p>GOOD ENGINEERS s'appuie sur l'État et sur des sociétés du secteur minier pour former des professionnels prêts pour le terrain.</p>
+    </div>
+    <div class="etat">
+      <div class="etat-drapeau" aria-hidden="true"><span></span><span></span><i>★</i></div>
+      <div>
+        <h3>L'État burkinabè</h3>
+        <p>Il accompagne GOOD ENGINEERS dans la phase d'immersion patriotique de la formation.</p>
+      </div>
+    </div>
+    <div class="partenaires">
+      <div class="partenaire"><span>West African United Drilling</span></div>
+      <div class="partenaire"><span>Unified Mining Group</span></div>
+      <div class="partenaire"><span>Glory Équipements</span></div>
+      <div class="partenaire"><span>Faso Équipements Store</span></div>
+      <div class="partenaire"><span>Vital Mining Seeds</span></div>
+      <div class="partenaire autres"><span>Et d'autres sociétés minières partenaires</span></div>
     </div>
   </div>
 </section>
